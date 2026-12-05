@@ -31,6 +31,13 @@ submits a single `SELECT`, and explains the rows it gets back.
 - **Server-side proxying.** The browser talks to Next.js route handlers; the
   bearer token stays on the server.
 
+## Demo 
+
+
+https://github.com/user-attachments/assets/759ed899-09f9-41f4-9153-7e4797d707b3
+
+<img width="2536" height="866" alt="image" src="https://github.com/user-attachments/assets/91ebc3b8-e861-4d52-8579-69e7f6f9f5d6" />
+
 ## Architecture
 
 ```mermaid
