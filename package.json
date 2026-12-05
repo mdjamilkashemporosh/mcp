@@ -1,22 +1,30 @@
 {
   "name": "mcp",
   "version": "1.0.0",
-  "description": "",
+  "description": "Ask a SQLite database questions in plain English with a LangChain agent, an MCP read-only query server, and a Next.js console.",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "seed": "tsx src/seed.ts",
     "server": "tsx src/server.ts",
     "agent": "tsx src/agent.ts",
-    "api": "tsx src/api.ts"
+    "api": "tsx src/api.ts",
+    "typecheck": "tsc --noEmit"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mdjamilkashemporosh/mcp.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "langchain",
+    "deepseek",
+    "sqlite",
+    "ai-agent"
+  ],
+  "author": "Md Jamil Kashem Porosh",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/mdjamilkashemporosh/mcp/issues"
   },
