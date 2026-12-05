@@ -1,0 +1,45 @@
+{
+  "name": "mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "seed": "tsx src/seed.ts",
+    "server": "tsx src/server.ts",
+    "agent": "tsx src/agent.ts",
+    "api": "tsx src/api.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdjamilkashemporosh/mcp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mdjamilkashemporosh/mcp/issues"
+  },
+  "homepage": "https://github.com/mdjamilkashemporosh/mcp#readme",
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/deepseek": "^1.1.27",
+    "@langchain/langgraph": "^1.7.7",
+    "@langchain/mcp-adapters": "^2.0.3",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
